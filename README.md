@@ -100,10 +100,3 @@ node challenge3.js
 ## License
 
 This project is licensed under the **MIT License** – see the [MIT License](LICENSE) file for details.
-
-```
-
----
-
-👉 Do you also want me to generate the **LICENSE file (MIT)** so you can just drop it in your repo alongside this README?
-```
