@@ -1,7 +1,3 @@
-Perfect 👍 Thanks Alex!
-I now have all the details I need. Below is a **ready-to-use `README.md`** file for your repo:
-
-````markdown
 # Week1_Code_Challenge
 
 This repository contains solutions for the **Week 1 Code Challenge** (Moringa School).  
